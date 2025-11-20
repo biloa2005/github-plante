@@ -1,0 +1,234 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: verdana;
+
+}
+.logo{
+    height:100px;
+    width:100px;
+}
+.option ul {
+    display:flex;
+    gap:36px;
+    text-decoration:none;
+    margin-top:26px;
+    margin-left:30px;
+    
+    
+}
+.option ul li{
+    list-style: none;
+    
+
+}
+.option ul li a{
+    color:white;
+
+    
+    text-decoration:none;
+}
+.navbar{
+display:flex;
+}
+
+header{
+    background-image: url("image/bg.jpg");
+    width:100%;
+    height:900px;
+    /* background-position:center; */
+    overflow: hidden;
+    /* background-size: contain;
+    background-repeat:no-repeat; */
+
+
+}
+.message p{
+    margin-top: 55px;
+    margin-left:40px;
+
+    font-size: 80px;
+    color:white;
+}
+.cellule{
+   
+   border: 1px solid white;
+   padding:0px;
+   width:200px;
+   text-align: center;
+   cursor:pointer;
+   margin:40px;
+   display:inline-block;
+   margin:130px;
+    
+}
+.cellule img{
+    width: 100%;
+    height:auto;
+    margin-bottom:10px;
+}
+.cellule p{
+   font-size:14px;
+}
+.section1 p{
+    font-size:56px;
+    margin-left:60px ;
+    margin-bottom: 15px;
+}
+sp{
+    border-bottom:7px solid rgba(0, 128, 0, 0.936);
+    width:5px;
+    display:inline;
+   font-weight: bold;
+    
+}
+.meilleur-plantes{
+   
+    margin-left:60px ;
+}
+.plantev1{
+    border:1px solid white;
+    
+    width:350px;
+    display:inline-block;
+   
+    cursor: pointer;
+
+}
+.plantev1 img{
+    width:100%;
+    height:auto;
+    margin-bottom: 10px;
+}
+.btn-vert{
+    background-color:rgba(0, 128, 0, 0.936);
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    color:#ffff;
+    height:39px;
+    width:130px;
+    padding: 11px 5px;
+    transform: translateX(125%);
+    
+}
+.prix{
+    color:rgba(0, 128, 0, 0.936);
+    font-size:14px;
+    transform:translateY(-66%)
+}
+.section-2{
+    
+margin-top:100px
+}
+.titre{
+    font-weight: bold;
+    font-size: 56px;
+}
+.plantev4 img{
+    height: 600px;
+    width:450px
+}
+.plantev4{
+    font-size: 30px;
+    border:1px solid white;
+    padding:12px;
+    /* border-width:1o0px; */
+    display:inline-block;
+    margin:0 0 9px 20px;
+    cursor: pointer;
+    /* height: 300px; */
+
+}
+.sous-section1{
+    font-size: 25px;
+    border:1px solid white;
+    padding:12px;
+    
+    display:inline-block;
+    margin: 9px;
+    cursor: pointer;
+   
+
+}
+.section-2{
+    display:flex
+}
+.sous-section1 {
+    display: block;
+}
+.imagev2{
+     width:950px;
+    height:230px; 
+    overflow: hidden;
+    margin-bottom: 10px;
+
+} 
+.btn-vert1{
+    background-color:rgba(0, 128, 0, 0.936);
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    color:#ffff;
+    height:39px;
+    width:130px;
+    padding: 11px 5px;
+    transform: translateX(600%);
+    
+}
+.plantev8{
+    border:1px solid white;
+    padding:16px;
+    width:300px;
+    display:inline-block;
+    margin: 20px;
+    cursor: pointer;
+
+}
+.img2{
+    width: 350px;
+    height: 500px;
+}
+.img3{
+    width:600px;
+    height: 500px;
+
+}
+.img4{
+    width:350px;
+    height: 500px;
+}
+.plantev9{
+    border:1px solid transparent;
+    padding:16px;
+    width:300px;
+    display:inline-block;
+    margin-left: 260px;
+    cursor: pointer;
+
+}
+.section-3{
+    align-content: center;
+}
+.plantev10{
+    border:1px solid white;
+    padding:16px;
+    width:300px;
+    display:inline-block;
+    margin-left: 75px;
+    cursor: pointer;
+    margin-right: 13px;
+
+}
+.btn-vert4{
+    background-color:rgba(0, 128, 0, 0.936);
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    color:#ffff;
+    height:39px;
+    width:130px;
+    padding: 11px 5px;
+    transform: translateX(300%);
+    
+}
