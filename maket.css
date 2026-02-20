@@ -209,6 +209,7 @@ margin-top:100px
 }
 .section-3{
     align-content: center;
+    overflow-X:auto ;
 }
 .plantev10{
     border:1px solid white;
@@ -231,4 +232,14 @@ margin-top:100px
     padding: 11px 5px;
     transform: translateX(300%);
     
+}
+/* script */
+.reveal{
+    opacity:0;
+    transform: translateY(30px);
+}
+.reveal-visible{
+    opacity:1;
+    transform:translateY(0);
+    transition:1s cubic-bezier(.5,0,0,1)
 }
